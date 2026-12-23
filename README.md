@@ -12,7 +12,7 @@
 
 <div align="center">
 
-I design and build interfaces — web, mobile, and lately desktop. Graphic design was my first career; TypeScript and React are how I work now. I also spend a lot of time building with coding agents..
+I design and build interfaces — web, mobile, and lately desktop. Graphic design was my first career; TypeScript and React are how I work now. I also spend a lot of time building with coding agents.
 
 These days I'm making [Reach Panel](https://github.com/pountzas/reach-Panel), an assistive keyboard and text-to-speech app for people with motor disabilities.
 
