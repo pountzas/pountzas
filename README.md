@@ -27,9 +27,9 @@ These days I'm making [Reach Panel](https://github.com/pountzas/reach-Panel), an
 Latest [Reach Panel](https://github.com/pountzas/reach-Panel) releases, updated automatically from the public repo.
 
 <!-- NOW:START -->
-- [Reach Panel v0.19.3](https://github.com/pountzas/reach-Panel/releases/tag/v0.19.3) — 24 Nov 2026
-- [Reach Panel v0.19.2](https://github.com/pountzas/reach-Panel/releases/tag/v0.19.2) — 18 Nov 2026
-- [Reach Panel v0.19.1](https://github.com/pountzas/reach-Panel/releases/tag/v0.19.1) — 14 Nov 2026
+- [Reach Panel v0.20.6](https://github.com/pountzas/reach-Panel/releases/tag/v0.20.6) — 25 Dec 2026
+- [Reach Panel v0.20.5](https://github.com/pountzas/reach-Panel/releases/tag/v0.20.5) — 24 Dec 2026
+- [Reach Panel v0.20.4](https://github.com/pountzas/reach-Panel/releases/tag/v0.20.4) — 11 Dec 2026
 <!-- NOW:END -->
 
 </div>
